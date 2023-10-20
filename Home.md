@@ -1,4 +1,4 @@
-# Plantswap
+# Persoonlijk | Plantswap
 
 - [Analyse](https://github.com/iBadr49/lose-your-head-plant-swap/wiki/1.-Analyse)
 
